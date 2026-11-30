@@ -10,8 +10,9 @@
 
 ### Hi, I'm Turker 👋
 
-I'm a computer engineering student building iOS apps independently as **TukoDev**. I like turning ideas into working products: real-time data, on-device vision and secure authentication.
+I'm an independent software developer focused on building native iOS applications, backend systems, and full-stack solutions.
 
+Interested in real-time systems, secure authentication, on-device AI, and modern software development.
 ### Featured Projects
 
 <table>
