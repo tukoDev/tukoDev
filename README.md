@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tukoDev/tukoDev/main/assets/banner.svg?v=2" alt="tukoDev - Independent Developer" width="100%" />
-</p>
+![tukoDev Banner](./assets/banner.svg)
 
 <p align="center">
   <a href="https://tukodev.com/"><img src="https://img.shields.io/badge/Website-tukodev.com-7c6af7?style=for-the-badge&logo=safari&logoColor=white" alt="Website"></a>
