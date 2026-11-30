@@ -1,40 +1,57 @@
-<h1 align="center">Hi, I'm Turker</h1>
-<h2 align="left">
-  <p align="left">
-    <a href="https://tukodev.com/">Visit My Website</a>
-  </p>
-</h2>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.youtube.com/channel/UCwf7sJelCZ94unEU8QOApCQ" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@tukocde" height="40" width="40" />
-  </a>
-  <br> 
-  <a href="https://discord.gg/tuko0714" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="tuko0714" height="40" width="40" />
-  </a>
-   tuko0714 
+<p align="center">
+  <img src="assets/banner.svg" alt="TukoDev - Turker, iOS developer" width="100%">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/Style/CSS/Overview.en.html" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
+<p align="center">
+  <a href="https://tukodev.com/"><img src="https://img.shields.io/badge/Website-tukodev.com-7c6af7?style=for-the-badge&logo=safari&logoColor=white" alt="Website"></a>
+  <a href="https://www.youtube.com/channel/UCwf7sJelCZ94unEU8QOApCQ"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <img src="https://img.shields.io/badge/Discord-tuko0714-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: tuko0714">
 </p>
+
+### Hi, I'm Turker 👋
+
+I'm a computer engineering student building iOS apps independently as **TukoDev**. I like turning ideas into working products: real-time data, on-device vision and secure authentication.
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/tukoDev/Portyx">📈 Portyx</a></h4>
+      <p>Real-time crypto and stock portfolio tracker with live Binance prices and interactive charts.</p>
+      <p><code>Swift</code> <code>SwiftUI</code> <code>Firebase</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/tukoDev/FitGen">🏋️ FitGen</a></h4>
+      <p>AI fitness coach with live form analysis through body pose detection.</p>
+      <p><code>SwiftUI</code> <code>Vision</code> <code>Groq API</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/tukoDev/qr-attendance-system">🔐 QR Attendance System</a></h4>
+      <p>Classroom attendance with rotating QR codes and passkey (WebAuthn) verification.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/tukoDev/tukoDev.site">🌐 tukoDev.site</a></h4>
+      <p>My personal website, hosted on GitHub Pages.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>GitHub Pages</code></p>
+    </td>
+  </tr>
+</table>
+
+### Tech Stack
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=tukodev&show_icons=true&locale=en" alt="tukodev" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/SwiftUI-0071E3?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI">
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white" alt="CSS">
 </p>
