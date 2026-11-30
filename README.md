@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="TukoDev - Turker, iOS developer" width="100%">
+  <img src="https://raw.githubusercontent.com/tukoDev/tukoDev/main/assets/banner.svg?v=2" alt="tukoDev - Independent Developer" width="100%" />
 </p>
 
 <p align="center">
